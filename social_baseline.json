@@ -1,0 +1,47 @@
+{
+ "BTC": {
+  "mentions_ema": 43.78,
+  "scans": 131,
+  "updated": 1798540445
+ },
+ "ETH": {
+  "mentions_ema": 25.2,
+  "scans": 131,
+  "updated": 1798540445
+ },
+ "SOL": {
+  "mentions_ema": 9.21,
+  "scans": 131,
+  "updated": 1798540445
+ },
+ "HYPE": {
+  "mentions_ema": 1.16,
+  "scans": 116,
+  "updated": 1798535943
+ },
+ "XRP": {
+  "mentions_ema": 14.14,
+  "scans": 131,
+  "updated": 1798540445
+ },
+ "NEAR": {
+  "mentions_ema": 1.38,
+  "scans": 115,
+  "updated": 1798540445
+ },
+ "BNB": {
+  "mentions_ema": 1.06,
+  "scans": 121,
+  "updated": 1798531458
+ },
+ "ZEC": {
+  "mentions_ema": 4.68,
+  "scans": 131,
+  "updated": 1798540445
+ },
+ "DOGE": {
+  "mentions_ema": 9.5,
+  "scans": 120,
+  "updated": 1798540445
+ }
+}

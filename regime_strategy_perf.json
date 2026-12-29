@@ -1,0 +1,128 @@
+{
+ "mean_reversion": {
+  "liquidation_proxy": {
+   "n": 240,
+   "hit": 0.5625
+  },
+  "mean_reverting": {
+   "n": 39452,
+   "hit": 0.544
+  },
+  "momentum_driven": {
+   "n": 31228,
+   "hit": 0.5348
+  },
+  "sideways": {
+   "n": 5973,
+   "hit": 0.5314
+  },
+  "strong_bear": {
+   "n": 6823,
+   "hit": 0.5556
+  },
+  "strong_bull": {
+   "n": 7065,
+   "hit": 0.5253
+  },
+  "vol_compression": {
+   "n": 12397,
+   "hit": 0.5389
+  },
+  "vol_expansion": {
+   "n": 5981,
+   "hit": 0.5228
+  },
+  "weak_bear": {
+   "n": 3549,
+   "hit": 0.53
+  },
+  "weak_bull": {
+   "n": 3500,
+   "hit": 0.5034
+  }
+ },
+ "breakout": {
+  "liquidation_proxy": {
+   "n": 194,
+   "hit": 0.4536
+  },
+  "mean_reverting": {
+   "n": 7387,
+   "hit": 0.4424
+  },
+  "momentum_driven": {
+   "n": 9022,
+   "hit": 0.4486
+  },
+  "sideways": {
+   "n": 80,
+   "hit": 0.425
+  },
+  "strong_bear": {
+   "n": 1651,
+   "hit": 0.4343
+  },
+  "strong_bull": {
+   "n": 1957,
+   "hit": 0.463
+  },
+  "vol_compression": {
+   "n": 1174,
+   "hit": 0.4182
+  },
+  "vol_expansion": {
+   "n": 1719,
+   "hit": 0.4497
+  },
+  "weak_bear": {
+   "n": 102,
+   "hit": 0.4314
+  },
+  "weak_bull": {
+   "n": 152,
+   "hit": 0.3553
+  }
+ },
+ "momentum_continuation": {
+  "liquidation_proxy": {
+   "n": 74,
+   "hit": 0.3649
+  },
+  "mean_reverting": {
+   "n": 22862,
+   "hit": 0.4657
+  },
+  "momentum_driven": {
+   "n": 44495,
+   "hit": 0.4795
+  },
+  "sideways": {
+   "n": 3,
+   "hit": 1.0
+  },
+  "strong_bear": {
+   "n": 23436,
+   "hit": 0.4633
+  },
+  "strong_bull": {
+   "n": 23263,
+   "hit": 0.4814
+  },
+  "vol_compression": {
+   "n": 5566,
+   "hit": 0.481
+  },
+  "vol_expansion": {
+   "n": 11418,
+   "hit": 0.5023
+  },
+  "weak_bear": {
+   "n": 6352,
+   "hit": 0.4885
+  },
+  "weak_bull": {
+   "n": 5847,
+   "hit": 0.5064
+  }
+ }
+}

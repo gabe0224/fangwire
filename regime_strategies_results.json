@@ -1,0 +1,507 @@
+{
+ "windows": 497082,
+ "selected": 237148,
+ "selected_frac": 0.4771,
+ "ties": 6694,
+ "regime_next_up_rate": {
+  "liquidation_proxy": {
+   "wins": 148,
+   "n": 314,
+   "hit": 0.4713
+  },
+  "mean_reverting": {
+   "wins": 77245,
+   "n": 153358,
+   "hit": 0.5037
+  },
+  "momentum_driven": {
+   "wins": 36422,
+   "n": 71972,
+   "hit": 0.5061
+  },
+  "sideways": {
+   "wins": 37591,
+   "n": 74437,
+   "hit": 0.505
+  },
+  "strong_bear": {
+   "wins": 12779,
+   "n": 23794,
+   "hit": 0.5371
+  },
+  "strong_bull": {
+   "wins": 11324,
+   "n": 23573,
+   "hit": 0.4804
+  },
+  "vol_compression": {
+   "wins": 35349,
+   "n": 69927,
+   "hit": 0.5055
+  },
+  "vol_expansion": {
+   "wins": 11054,
+   "n": 22202,
+   "hit": 0.4979
+  },
+  "weak_bear": {
+   "wins": 14808,
+   "n": 28912,
+   "hit": 0.5122
+  },
+  "weak_bull": {
+   "wins": 14132,
+   "n": 28593,
+   "hit": 0.4942
+  }
+ },
+ "selector_hit_by_regime": {
+  "liquidation_proxy": {
+   "wins": 34,
+   "n": 51,
+   "hit": 0.6667
+  },
+  "mean_reverting": {
+   "wins": 31132,
+   "n": 59686,
+   "hit": 0.5216
+  },
+  "momentum_driven": {
+   "wins": 31413,
+   "n": 61404,
+   "hit": 0.5116
+  },
+  "sideways": {
+   "wins": 3232,
+   "n": 6087,
+   "hit": 0.531
+  },
+  "strong_bear": {
+   "wins": 11441,
+   "n": 23761,
+   "hit": 0.4815
+  },
+  "strong_bull": {
+   "wins": 11532,
+   "n": 23528,
+   "hit": 0.4901
+  },
+  "vol_compression": {
+   "wins": 10090,
+   "n": 19429,
+   "hit": 0.5193
+  },
+  "vol_expansion": {
+   "wins": 7585,
+   "n": 14794,
+   "hit": 0.5127
+  },
+  "weak_bear": {
+   "wins": 7314,
+   "n": 14607,
+   "hit": 0.5007
+  },
+  "weak_bull": {
+   "wins": 6893,
+   "n": 13801,
+   "hit": 0.4995
+  }
+ },
+ "strategy_active_ge0.5": {
+  "breakout": {
+   "wins": 10422,
+   "n": 23438,
+   "hit": 0.4447
+  },
+  "mean_reversion": {
+   "wins": 62426,
+   "n": 116208,
+   "hit": 0.5372
+  },
+  "momentum_continuation": {
+   "wins": 68543,
+   "n": 143316,
+   "hit": 0.4783
+  }
+ },
+ "strategy_strong_ge0.65": {
+  "breakout": {
+   "wins": 3342,
+   "n": 7728,
+   "hit": 0.4325
+  },
+  "mean_reversion": {
+   "wins": 39951,
+   "n": 73541,
+   "hit": 0.5432
+  },
+  "momentum_continuation": {
+   "wins": 30556,
+   "n": 63934,
+   "hit": 0.4779
+  }
+ },
+ "strategy_by_regime": {
+  "breakout@liquidation_proxy": {
+   "wins": 88,
+   "n": 194,
+   "hit": 0.4536
+  },
+  "breakout@mean_reverting": {
+   "wins": 3268,
+   "n": 7387,
+   "hit": 0.4424
+  },
+  "breakout@momentum_driven": {
+   "wins": 4047,
+   "n": 9022,
+   "hit": 0.4486
+  },
+  "breakout@sideways": {
+   "wins": 34,
+   "n": 80,
+   "hit": 0.425
+  },
+  "breakout@strong_bear": {
+   "wins": 717,
+   "n": 1651,
+   "hit": 0.4343
+  },
+  "breakout@strong_bull": {
+   "wins": 906,
+   "n": 1957,
+   "hit": 0.463
+  },
+  "breakout@vol_compression": {
+   "wins": 491,
+   "n": 1174,
+   "hit": 0.4182
+  },
+  "breakout@vol_expansion": {
+   "wins": 773,
+   "n": 1719,
+   "hit": 0.4497
+  },
+  "breakout@weak_bear": {
+   "wins": 44,
+   "n": 102,
+   "hit": 0.4314
+  },
+  "breakout@weak_bull": {
+   "wins": 54,
+   "n": 152,
+   "hit": 0.3553
+  },
+  "mean_reversion@liquidation_proxy": {
+   "wins": 135,
+   "n": 240,
+   "hit": 0.5625
+  },
+  "mean_reversion@mean_reverting": {
+   "wins": 21463,
+   "n": 39452,
+   "hit": 0.544
+  },
+  "mean_reversion@momentum_driven": {
+   "wins": 16701,
+   "n": 31228,
+   "hit": 0.5348
+  },
+  "mean_reversion@sideways": {
+   "wins": 3174,
+   "n": 5973,
+   "hit": 0.5314
+  },
+  "mean_reversion@strong_bear": {
+   "wins": 3791,
+   "n": 6823,
+   "hit": 0.5556
+  },
+  "mean_reversion@strong_bull": {
+   "wins": 3711,
+   "n": 7065,
+   "hit": 0.5253
+  },
+  "mean_reversion@vol_compression": {
+   "wins": 6681,
+   "n": 12397,
+   "hit": 0.5389
+  },
+  "mean_reversion@vol_expansion": {
+   "wins": 3127,
+   "n": 5981,
+   "hit": 0.5228
+  },
+  "mean_reversion@weak_bear": {
+   "wins": 1881,
+   "n": 3549,
+   "hit": 0.53
+  },
+  "mean_reversion@weak_bull": {
+   "wins": 1762,
+   "n": 3500,
+   "hit": 0.5034
+  },
+  "momentum_continuation@liquidation_proxy": {
+   "wins": 27,
+   "n": 74,
+   "hit": 0.3649
+  },
+  "momentum_continuation@mean_reverting": {
+   "wins": 10647,
+   "n": 22862,
+   "hit": 0.4657
+  },
+  "momentum_continuation@momentum_driven": {
+   "wins": 21334,
+   "n": 44495,
+   "hit": 0.4795
+  },
+  "momentum_continuation@sideways": {
+   "wins": 3,
+   "n": 3,
+   "hit": 1.0
+  },
+  "momentum_continuation@strong_bear": {
+   "wins": 10858,
+   "n": 23436,
+   "hit": 0.4633
+  },
+  "momentum_continuation@strong_bull": {
+   "wins": 11198,
+   "n": 23263,
+   "hit": 0.4814
+  },
+  "momentum_continuation@vol_compression": {
+   "wins": 2677,
+   "n": 5566,
+   "hit": 0.481
+  },
+  "momentum_continuation@vol_expansion": {
+   "wins": 5735,
+   "n": 11418,
+   "hit": 0.5023
+  },
+  "momentum_continuation@weak_bear": {
+   "wins": 3103,
+   "n": 6352,
+   "hit": 0.4885
+  },
+  "momentum_continuation@weak_bull": {
+   "wins": 2961,
+   "n": 5847,
+   "hit": 0.5064
+  }
+ },
+ "selector": {
+  "selector": {
+   "wins": 120666,
+   "n": 237148,
+   "hit": 0.5088
+  }
+ },
+ "selector_by_coin": {
+  "BNB": {
+   "wins": 16990,
+   "n": 33630,
+   "hit": 0.5052
+  },
+  "BTC": {
+   "wins": 17122,
+   "n": 33353,
+   "hit": 0.5134
+  },
+  "ETH": {
+   "wins": 17232,
+   "n": 33604,
+   "hit": 0.5128
+  },
+  "HYPE": {
+   "wins": 2126,
+   "n": 4303,
+   "hit": 0.4941
+  },
+  "NEAR": {
+   "wins": 16656,
+   "n": 32568,
+   "hit": 0.5114
+  },
+  "SOL": {
+   "wins": 17342,
+   "n": 34200,
+   "hit": 0.5071
+  },
+  "XRP": {
+   "wins": 16405,
+   "n": 32475,
+   "hit": 0.5052
+  },
+  "ZEC": {
+   "wins": 16793,
+   "n": 33015,
+   "hit": 0.5086
+  }
+ },
+ "selector_by_strategy": {
+  "breakout": {
+   "wins": 754,
+   "n": 1741,
+   "hit": 0.4331
+  },
+  "mean_reversion": {
+   "wins": 54926,
+   "n": 101925,
+   "hit": 0.5389
+  },
+  "momentum_continuation": {
+   "wins": 64986,
+   "n": 133482,
+   "hit": 0.4869
+  }
+ },
+ "selector_half_split": {
+  "first_half": {
+   "wins": 59354,
+   "n": 116136,
+   "hit": 0.5111
+  },
+  "second_half": {
+   "wins": 61312,
+   "n": 121012,
+   "hit": 0.5067
+  }
+ },
+ "selector_transitioning": {
+  "stable": {
+   "wins": 49853,
+   "n": 98150,
+   "hit": 0.5079
+  },
+  "transitioning": {
+   "wins": 70813,
+   "n": 138998,
+   "hit": 0.5095
+  }
+ },
+ "no_trade_buckets_best_lean_hit": {
+  "nt 0.35-0.55": {
+   "wins": 87347,
+   "n": 173995,
+   "hit": 0.502
+  },
+  "nt<0.35": {
+   "wins": 160173,
+   "n": 320301,
+   "hit": 0.5001
+  },
+  "nt>=0.55": {
+   "wins": 1429,
+   "n": 2786,
+   "hit": 0.5129
+  }
+ },
+ "no_trade_buckets_mean_abs_next_move_bp": {
+  "nt>=0.55": 43.24,
+  "nt<0.35": 27.72,
+  "nt 0.35-0.55": 27.22
+ },
+ "spillover_follow": {
+  "follow_spillover_|s|>0.05": {
+   "wins": 177870,
+   "n": 370301,
+   "hit": 0.4803
+  }
+ },
+ "spillover_buckets": {
+  "|s| 0.05-0.15": {
+   "wins": 83330,
+   "n": 170527,
+   "hit": 0.4887
+  },
+  "|s| 0.15-0.30": {
+   "wins": 53820,
+   "n": 113404,
+   "hit": 0.4746
+  },
+  "|s|>=0.30": {
+   "wins": 40720,
+   "n": 86370,
+   "hit": 0.4715
+  }
+ },
+ "selector_x_spillover": {
+  "spillover_agrees": {
+   "wins": 34067,
+   "n": 71202,
+   "hit": 0.4785
+  },
+  "spillover_disagrees": {
+   "wins": 59537,
+   "n": 112489,
+   "hit": 0.5293
+  }
+ },
+ "rel_mom_follow": {
+  "follow_rel_mom16_|z|>0.5": {
+   "wins": 131030,
+   "n": 268194,
+   "hit": 0.4886
+  }
+ },
+ "breakout_triggered_vs_armed": {
+  "armed": {
+   "wins": 7,
+   "n": 20,
+   "hit": 0.35
+  },
+  "triggered": {
+   "wins": 10415,
+   "n": 23418,
+   "hit": 0.4447
+  }
+ },
+ "mean_reversion_by_exhaustion_count": {
+  "exh=2": {
+   "wins": 35269,
+   "n": 66499,
+   "hit": 0.5304
+  },
+  "exh=3": {
+   "wins": 14164,
+   "n": 26052,
+   "hit": 0.5437
+  },
+  "exh=4": {
+   "wins": 7351,
+   "n": 13417,
+   "hit": 0.5479
+  },
+  "exh=5": {
+   "wins": 4733,
+   "n": 8534,
+   "hit": 0.5546
+  },
+  "exh=6": {
+   "wins": 909,
+   "n": 1706,
+   "hit": 0.5328
+  }
+ },
+ "walkforward_hist_selector": {
+  "second_half_no_hist": {
+   "wins": 61312,
+   "n": 121012,
+   "hit": 0.5067
+  },
+  "second_half_walkforward_hist": {
+   "wins": 60883,
+   "n": 119945,
+   "hit": 0.5076
+  }
+ },
+ "walkforward_second_half_windows": {
+  "second_half_no_hist_windows": 252852,
+  "second_half_walkforward_hist_windows": 252852
+ },
+ "elapsed_sec": 183.5
+}

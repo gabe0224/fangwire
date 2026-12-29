@@ -1,0 +1,27 @@
+# Secrets — never commit
+.push_secret
+.vapid_private.pem
+.vapid_public.txt
+.env
+.env.*
+*.pem
+*.key
+*secret*
+
+# Logs / live data
+paper_log*.jsonl
+settle_log.jsonl
+settle_logger.out
+social_feed.json
+*_cache.json
+chartscanai_200day_trades.csv
+
+# Caches / models / envs
+kline_cache/
+models/
+.venv/
+__pycache__/
+*.pyc
+
+# Generated build output
+app/worker.js

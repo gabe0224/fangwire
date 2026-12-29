@@ -1,0 +1,53 @@
+{
+ "_note": "SAMPLE/ILLUSTRATIVE posts only - not a live social feed. Replace with a real source (see RESEARCH.md).",
+ "posts": [
+  {
+   "author": "sample_a",
+   "followers": 52000,
+   "ts": 1798276295,
+   "text": "$SOL breaking down, sellers in control, lower from here, bleed continues"
+  },
+  {
+   "author": "sample_b",
+   "followers": 18000,
+   "ts": 1798275995,
+   "text": "Solana short setup, bearish structure, dump risk high"
+  },
+  {
+   "author": "sample_c",
+   "followers": 9000,
+   "ts": 1798275695,
+   "text": "$SOL weak, selling every bounce, capitulation watch"
+  },
+  {
+   "author": "sample_d",
+   "followers": 120000,
+   "ts": 1798276195,
+   "text": "Bitcoin holding support, buyers bidding, bullish while above 49k"
+  },
+  {
+   "author": "sample_e",
+   "followers": 30000,
+   "ts": 1798275395,
+   "text": "$BTC accumulation zone, long bias, rally possible"
+  },
+  {
+   "author": "sample_f",
+   "followers": 4000,
+   "ts": 1798276095,
+   "text": "ETH quiet, no strong view"
+  },
+  {
+   "author": "sample_g",
+   "followers": 75000,
+   "ts": 1798276395,
+   "text": "$HYPE breakout, momentum strong, buyers stepping in, higher"
+  },
+  {
+   "author": "sample_h",
+   "followers": 15000,
+   "ts": 1798275795,
+   "text": "Hyperliquid long, squeeze potential, green candles"
+  }
+ ]
+}

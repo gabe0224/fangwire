@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "updated": "2026-12-29",
+  "objective": "Accuracy of UP/DOWN resolution only. No fee/P&L framing.",
+  "no_silent_production_changes": [
+    "Core scoring, thresholds, weights, logging, and grading never change silently.",
+    "Every production-affecting change is pre-registered here first, versioned (v2 beside v1), and announced with a new build stamp.",
+    "Shadow/display voices carry zero scoring weight until promotion criteria are met and recorded here.",
+    "Backtest-only evidence never promotes; paper-forward or locked out-of-sample evidence is required.",
+    "If a change is reverted, the revert is recorded here with the reason."
+  ],
+  "promotion_criteria": {
+    "min_decided": 200,
+    "hit_rate": ">50% with cluster-aware confidence interval excluding 50% (coins in the same window are correlated; naive binomial CIs are too narrow)",
+    "beat_the_mid": "Directional accuracy must beat simply following the market mid at the same decision minute (beat-the-mid test), not just beat 50%",
+    "calibration": "Stated probabilities/support must calibrate: bucket hit rates monotonic and within sampling error of stated values; Brier score no worse than the market mid",
+    "out_of_sample": "Evidence must be paper-forward or locked out-of-sample; in-sample backtest alone never promotes",
+    "one_change": "Promotion is one pre-registered change at a time, versioned (v2 beside v1), never a silent retune",
+    "accuracy_only": "Judged on UP/DOWN resolution accuracy only; no fee/P&L framing (the maintainer, 2026-12-29)"
+  },
+  "experiments": [
+    {
+      "id": "core_call",
+      "name": "Core composite call (THE CALL)",
+      "status": "production",
+      "hypothesis": "15m/1h fundamentals + social + crowding composite calls UP/DOWN direction.",
+      "evidence": "Paper-graded 50.1% (261/521) at 2026-12-29 snapshot; backtest ~49% OOS. Proof bar NOT cleared.",
+      "scoring_weight": 1,
+      "notes": "The only production voice. Any scoring change is a versioned experiment, never silent.",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "quant_regime_display",
+      "name": "Quantitative regime/strategy section (2.0 Part C)",
+      "status": "display_only",
+      "hypothesis": "Regime label + competing strategy support shares explain the call and its alternatives better than a single score.",
+      "evidence": "No accuracy evidence yet; simplified worker-computed live display counterpart to Part B regime_selector. Support shares are relative support, not win probabilities.",
+      "scoring_weight": 0,
+      "notes": "Zero scoring weight. Promotion to any scoring role requires the full global criteria plus calibration of support shares against graded outcomes by regime/strategy.",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "regime_selector",
+      "name": "Regime classifier + strategy selector (2.0 Part B)",
+      "status": "shadow_paper",
+      "hypothesis": "11-regime classifier + momentum/mean-reversion/breakout/no-trade selector with cross-asset features beats a single composite.",
+      "evidence": "Backtest in regime_strategies_backtest.py / FANGWIRE_2_0_PART_B.md (Part B); paper-forward collecting as shadow signal regime_selector. Regime/strategy shares are relative fit, not calibrated probabilities.",
+      "scoring_weight": 0,
+      "notes": "Python paper-log engine (regime_strategies.py). App quant section is the simplified live display counterpart and surfaces regime_selector fields when present in the payload.",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "chartscanai",
+      "name": "ChartScanAI indicator-combo shift alerts",
+      "status": "shadow_paper",
+      "hypothesis": "Trader indicator confluence (BB/RSI/VWAP/EMA/MACD/volume/S-R/flow) flags temporary momentum shifts, especially against the crowd.",
+      "evidence": "200-day sim: strength>=55 54.0%, strong>=65 55.5%, strong UP 57.7%. Live paper grading collecting; on-device monitor now splits by coin/strategy/regime with calibration, coverage, drift.",
+      "scoring_weight": 0,
+      "notes": "Alerts carry regime/strategy tags from 2.0 Part C. Entry minutes 2-5 (plan 3), late 6-9 only strength>=75.",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "shift_watch",
+      "name": "SHIFT WATCH against-crowd flag",
+      "status": "shadow_paper",
+      "hypothesis": "Core not BUY UP + AI-enhanced correction/fade/funding alignment catches up-reversals in bearish tape.",
+      "evidence": "0 flags in first ~800 rows; collecting.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "meanrev_fade",
+      "name": "Mean-reversion fade (Bollinger/RSI extremes)",
+      "status": "shadow_paper",
+      "hypothesis": "Fading stretched extremes beats continuation at 15m.",
+      "evidence": "730d backtest 54.4% (56.5% quiet tape), cluster CI above 50%; blending into momentum failed (47.5%). Strongest simple signal; still shadow.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "trade_model_5w",
+      "name": "Trade Model past-5 ridge + HAR vol",
+      "status": "shadow_paper",
+      "hypothesis": "Past-5 candle features predict next-window direction selectively.",
+      "evidence": "730d 52.17% all, 56.0% selective; paper selective 63.1% (53/84) small sample.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "lgbm_5w",
+      "name": "LightGBM past-5 challenger",
+      "status": "shadow_paper",
+      "hypothesis": "Gradient boosting beats ridge on past-5 features.",
+      "evidence": "OOS Brier 0.24915 vs ridge 0.24923 (marginal); paper selective 63.0% (63/100).",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "ai_enhanced",
+      "name": "AI-ENHANCED blend",
+      "status": "shadow_paper",
+      "hypothesis": "Educated blend beside the core improves direction calls.",
+      "evidence": "Paper selective 56.0% (256/457), UP side 61.1% (n=211). Beside core, never replaces it.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "allaboutai_correction",
+      "name": "AllAboutAI market-anchored correction",
+      "status": "shadow_paper",
+      "hypothesis": "Correction vs market mid adds directional information.",
+      "evidence": "Paper selective 53.9% (230/427); original lockbox CI crossed zero.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "ai_sentiment",
+      "name": "CryptoBERT social stance",
+      "status": "shadow_paper",
+      "hypothesis": "Transformer stance on social posts beats keyword counting.",
+      "evidence": "Paper 52.5% (385/734), heavily UP-skewed sample.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "settlement_prob_har",
+      "name": "Settlement fair-value (HAR vol)",
+      "status": "shadow_paper",
+      "hypothesis": "Distance-to-strike / vol / time estimates settle probability better than mid alone.",
+      "evidence": "Brier beats naive in backtest; drives lock display blend, not the core call.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "locked_calls",
+      "name": "Locked calls (first >=65% crossing)",
+      "status": "collecting",
+      "hypothesis": "Freezing direction at first 65% settle-probability crossing is a disciplined, gradeable record.",
+      "evidence": "0 graded locks at 2026-12-29; buckets collecting. Same-minute comparison only.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "late_calls",
+      "name": "2-minute end calls",
+      "status": "collecting",
+      "hypothesis": "Near-settlement locked calls grade honestly when compared same-minute.",
+      "evidence": "Collecting; high hit rate expected because outcome is mostly decided.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "prior_candle_fade",
+      "name": "prior candle fade",
+      "status": "shadow_paper",
+      "hypothesis": "Prior candle direction fades next window.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "book_imbalance",
+      "name": "book imbalance",
+      "status": "shadow_paper",
+      "hypothesis": "Coinbase book imbalance predicts short-term direction.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "btc_spillover",
+      "name": "btc spillover",
+      "status": "shadow_paper",
+      "hypothesis": "BTC move spills into alt direction.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "calibration_shrink",
+      "name": "calibration shrink",
+      "status": "shadow_paper",
+      "hypothesis": "Shrinking stated probabilities toward 50% improves calibration.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "crowding_extreme",
+      "name": "crowding extreme",
+      "status": "shadow_paper",
+      "hypothesis": "Extreme long/short crowding fades.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "exhaustion",
+      "name": "exhaustion",
+      "status": "shadow_paper",
+      "hypothesis": "Extreme composite scores mark exhaustion, not continuation.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "fade_clv",
+      "name": "fade clv",
+      "status": "shadow_paper",
+      "hypothesis": "Fade entries judged by closing-line value vs mid.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "funding_extreme",
+      "name": "funding extreme",
+      "status": "shadow_paper",
+      "hypothesis": "Extreme funding fades the crowded side.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "late_favorite",
+      "name": "late favorite",
+      "status": "shadow_paper",
+      "hypothesis": "Late-window favorite keeps winning (lock-in).",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "liquidation_event",
+      "name": "liquidation event",
+      "status": "shadow_paper",
+      "hypothesis": "Liquidation cascades mark local extremes.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "longshot_veto",
+      "name": "longshot veto",
+      "status": "shadow_paper",
+      "hypothesis": "Veto longshot-side calls with poor base rates.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "rti_dispersion",
+      "name": "rti dispersion",
+      "status": "shadow_paper",
+      "hypothesis": "Venue price dispersion flags unreliable settlement basis.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "settlement_prob",
+      "name": "settlement prob",
+      "status": "shadow_paper",
+      "hypothesis": "Settlement fair-value (non-HAR) baseline.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "spread_lifecycle",
+      "name": "spread lifecycle",
+      "status": "shadow_paper",
+      "hypothesis": "Spread widening/narrowing lifecycle predicts resolution.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "taker_flow_divergence",
+      "name": "taker flow divergence",
+      "status": "shadow_paper",
+      "hypothesis": "Taker flow diverging from price predicts reversal.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "tie_rounding",
+      "name": "tie rounding",
+      "status": "shadow_paper",
+      "hypothesis": "Near-strike tie/rounding effects on resolution.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "vol_regime",
+      "name": "vol regime",
+      "status": "shadow_paper",
+      "hypothesis": "Volatility regime gates which signals work (fade collapsed in high ATR).",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "vwap_reversion",
+      "name": "vwap reversion",
+      "status": "shadow_paper",
+      "hypothesis": "VWAP stretch reverts.",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    },
+    {
+      "id": "xvenue_gap",
+      "name": "xvenue gap",
+      "status": "shadow_paper",
+      "hypothesis": "Cross-venue price gap (superseded by xvenue_mismatch_v2 where present).",
+      "evidence": "Paper-logged and graded with the shadow suite; no promotion evidence yet.",
+      "scoring_weight": 0,
+      "notes": "",
+      "promotion_criteria": "global (see promotion_criteria)"
+    }
+  ],
+  "change_log": [
+    {
+      "date": "2026-12-29",
+      "change": "2.0 Part C: quantitative regime/strategy display (worker simplified v1), ChartScanAI regime/strategy tags + accuracy monitor splits, this registry. Zero scoring weight; core call, logging, grading unchanged.",
+      "experiment": "quant_regime_display"
+    }
+  ]
+}

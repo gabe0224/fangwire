@@ -1,0 +1,9 @@
+# AI second voice deps (CryptoBERT ONNX + LightGBM challenger).
+# Install into .venv (see ai_setup.py). numpy>=2 + pandas pinned
+# because system pandas/scipy break under mixed numpy majors.
+onnxruntime>=1.17
+onnx>=1.16
+tokenizers==0.21.4
+lightgbm>=4.3
+numpy>=2.0,<2.8
+pandas>=2.2

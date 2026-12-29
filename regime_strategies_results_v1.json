@@ -1,0 +1,427 @@
+{
+ "windows": 497082,
+ "selected": 216494,
+ "selected_frac": 0.4355,
+ "ties": 6694,
+ "regime_next_up_rate": {
+  "liquidation_proxy": {
+   "wins": 87,
+   "n": 190,
+   "hit": 0.4579
+  },
+  "mean_reverting": {
+   "wins": 33063,
+   "n": 65421,
+   "hit": 0.5054
+  },
+  "momentum_driven": {
+   "wins": 25602,
+   "n": 50728,
+   "hit": 0.5047
+  },
+  "sideways": {
+   "wins": 140991,
+   "n": 279900,
+   "hit": 0.5037
+  },
+  "strong_bear": {
+   "wins": 13392,
+   "n": 25060,
+   "hit": 0.5344
+  },
+  "strong_bull": {
+   "wins": 11957,
+   "n": 24712,
+   "hit": 0.4839
+  },
+  "vol_compression": {
+   "wins": 15833,
+   "n": 31116,
+   "hit": 0.5088
+  },
+  "vol_expansion": {
+   "wins": 9924,
+   "n": 19949,
+   "hit": 0.4975
+  },
+  "weak_bear": {
+   "wins": 3,
+   "n": 4,
+   "hit": 0.75
+  },
+  "weak_bull": {
+   "wins": 0,
+   "n": 2,
+   "hit": 0.0
+  }
+ },
+ "selector_hit_by_regime": {
+  "liquidation_proxy": {
+   "wins": 18,
+   "n": 27,
+   "hit": 0.6667
+  },
+  "mean_reverting": {
+   "wins": 18844,
+   "n": 37573,
+   "hit": 0.5015
+  },
+  "momentum_driven": {
+   "wins": 16578,
+   "n": 33423,
+   "hit": 0.496
+  },
+  "sideways": {
+   "wins": 40069,
+   "n": 78262,
+   "hit": 0.512
+  },
+  "strong_bear": {
+   "wins": 9367,
+   "n": 19886,
+   "hit": 0.471
+  },
+  "strong_bull": {
+   "wins": 9615,
+   "n": 19715,
+   "hit": 0.4877
+  },
+  "vol_compression": {
+   "wins": 7273,
+   "n": 14437,
+   "hit": 0.5038
+  },
+  "vol_expansion": {
+   "wins": 6748,
+   "n": 13166,
+   "hit": 0.5125
+  },
+  "weak_bear": {
+   "wins": 1,
+   "n": 4,
+   "hit": 0.25
+  },
+  "weak_bull": {
+   "wins": 1,
+   "n": 1,
+   "hit": 1.0
+  }
+ },
+ "strategy_active_ge0.5": {
+  "breakout": {
+   "wins": 10422,
+   "n": 23438,
+   "hit": 0.4447
+  },
+  "mean_reversion": {
+   "wins": 62461,
+   "n": 116261,
+   "hit": 0.5372
+  },
+  "momentum_continuation": {
+   "wins": 68543,
+   "n": 143316,
+   "hit": 0.4783
+  }
+ },
+ "strategy_strong_ge0.65": {
+  "breakout": {
+   "wins": 3342,
+   "n": 7728,
+   "hit": 0.4325
+  },
+  "mean_reversion": {
+   "wins": 37068,
+   "n": 68174,
+   "hit": 0.5437
+  },
+  "momentum_continuation": {
+   "wins": 30556,
+   "n": 63934,
+   "hit": 0.4779
+  }
+ },
+ "strategy_by_regime": {
+  "breakout@liquidation_proxy": {
+   "wins": 64,
+   "n": 147,
+   "hit": 0.4354
+  },
+  "breakout@mean_reverting": {
+   "wins": 2558,
+   "n": 5726,
+   "hit": 0.4467
+  },
+  "breakout@momentum_driven": {
+   "wins": 3768,
+   "n": 8387,
+   "hit": 0.4493
+  },
+  "breakout@sideways": {
+   "wins": 1236,
+   "n": 2921,
+   "hit": 0.4231
+  },
+  "breakout@strong_bear": {
+   "wins": 717,
+   "n": 1643,
+   "hit": 0.4364
+  },
+  "breakout@strong_bull": {
+   "wins": 900,
+   "n": 1942,
+   "hit": 0.4634
+  },
+  "breakout@vol_compression": {
+   "wins": 414,
+   "n": 970,
+   "hit": 0.4268
+  },
+  "breakout@vol_expansion": {
+   "wins": 765,
+   "n": 1702,
+   "hit": 0.4495
+  },
+  "mean_reversion@liquidation_proxy": {
+   "wins": 94,
+   "n": 164,
+   "hit": 0.5732
+  },
+  "mean_reversion@mean_reverting": {
+   "wins": 12264,
+   "n": 22388,
+   "hit": 0.5478
+  },
+  "mean_reversion@momentum_driven": {
+   "wins": 12943,
+   "n": 24122,
+   "hit": 0.5366
+  },
+  "mean_reversion@sideways": {
+   "wins": 22987,
+   "n": 43208,
+   "hit": 0.532
+  },
+  "mean_reversion@strong_bear": {
+   "wins": 3837,
+   "n": 6911,
+   "hit": 0.5552
+  },
+  "mean_reversion@strong_bull": {
+   "wins": 3747,
+   "n": 7147,
+   "hit": 0.5243
+  },
+  "mean_reversion@vol_compression": {
+   "wins": 3598,
+   "n": 6607,
+   "hit": 0.5446
+  },
+  "mean_reversion@vol_expansion": {
+   "wins": 2989,
+   "n": 5712,
+   "hit": 0.5233
+  },
+  "mean_reversion@weak_bull": {
+   "wins": 2,
+   "n": 2,
+   "hit": 1.0
+  },
+  "momentum_continuation@liquidation_proxy": {
+   "wins": 25,
+   "n": 71,
+   "hit": 0.3521
+  },
+  "momentum_continuation@mean_reverting": {
+   "wins": 10484,
+   "n": 22531,
+   "hit": 0.4653
+  },
+  "momentum_continuation@momentum_driven": {
+   "wins": 20641,
+   "n": 43054,
+   "hit": 0.4794
+  },
+  "momentum_continuation@sideways": {
+   "wins": 5674,
+   "n": 11590,
+   "hit": 0.4896
+  },
+  "momentum_continuation@strong_bear": {
+   "wins": 11519,
+   "n": 24756,
+   "hit": 0.4653
+  },
+  "momentum_continuation@strong_bull": {
+   "wins": 11863,
+   "n": 24473,
+   "hit": 0.4847
+  },
+  "momentum_continuation@vol_compression": {
+   "wins": 2539,
+   "n": 5275,
+   "hit": 0.4813
+  },
+  "momentum_continuation@vol_expansion": {
+   "wins": 5798,
+   "n": 11566,
+   "hit": 0.5013
+  }
+ },
+ "selector": {
+  "selector": {
+   "wins": 108514,
+   "n": 216494,
+   "hit": 0.5012
+  }
+ },
+ "selector_by_coin": {
+  "BNB": {
+   "wins": 15378,
+   "n": 30750,
+   "hit": 0.5001
+  },
+  "BTC": {
+   "wins": 15539,
+   "n": 30920,
+   "hit": 0.5026
+  },
+  "ETH": {
+   "wins": 15408,
+   "n": 30694,
+   "hit": 0.502
+  },
+  "HYPE": {
+   "wins": 1883,
+   "n": 3864,
+   "hit": 0.4873
+  },
+  "NEAR": {
+   "wins": 14972,
+   "n": 29635,
+   "hit": 0.5052
+  },
+  "SOL": {
+   "wins": 15636,
+   "n": 31259,
+   "hit": 0.5002
+  },
+  "XRP": {
+   "wins": 14670,
+   "n": 29457,
+   "hit": 0.498
+  },
+  "ZEC": {
+   "wins": 15028,
+   "n": 29915,
+   "hit": 0.5024
+  }
+ },
+ "selector_by_strategy": {
+  "breakout": {
+   "wins": 2273,
+   "n": 4984,
+   "hit": 0.4561
+  },
+  "mean_reversion": {
+   "wins": 33686,
+   "n": 62775,
+   "hit": 0.5366
+  },
+  "momentum_continuation": {
+   "wins": 72555,
+   "n": 148735,
+   "hit": 0.4878
+  }
+ },
+ "selector_half_split": {
+  "first_half": {
+   "wins": 53293,
+   "n": 105710,
+   "hit": 0.5041
+  },
+  "second_half": {
+   "wins": 55221,
+   "n": 110784,
+   "hit": 0.4985
+  }
+ },
+ "selector_transitioning": {
+  "stable": {
+   "wins": 59565,
+   "n": 118331,
+   "hit": 0.5034
+  },
+  "transitioning": {
+   "wins": 48949,
+   "n": 98163,
+   "hit": 0.4987
+  }
+ },
+ "no_trade_buckets_best_lean_hit": {
+  "nt 0.35-0.55": {
+   "wins": 41947,
+   "n": 83731,
+   "hit": 0.501
+  },
+  "nt<0.35": {
+   "wins": 182226,
+   "n": 365826,
+   "hit": 0.4981
+  },
+  "nt>=0.55": {
+   "wins": 24751,
+   "n": 47525,
+   "hit": 0.5208
+  }
+ },
+ "no_trade_buckets_mean_abs_next_move_bp": {
+  "nt>=0.55": 36.0,
+  "nt<0.35": 26.78,
+  "nt 0.35-0.55": 26.6
+ },
+ "spillover_follow": {
+  "follow_spillover_|s|>0.05": {
+   "wins": 177870,
+   "n": 370301,
+   "hit": 0.4803
+  }
+ },
+ "spillover_buckets": {
+  "|s| 0.05-0.15": {
+   "wins": 83330,
+   "n": 170527,
+   "hit": 0.4887
+  },
+  "|s| 0.15-0.30": {
+   "wins": 53820,
+   "n": 113404,
+   "hit": 0.4746
+  },
+  "|s|>=0.30": {
+   "wins": 40720,
+   "n": 86370,
+   "hit": 0.4715
+  }
+ },
+ "selector_x_spillover": {
+  "spillover_agrees": {
+   "wins": 33236,
+   "n": 69871,
+   "hit": 0.4757
+  },
+  "spillover_disagrees": {
+   "wins": 49377,
+   "n": 94802,
+   "hit": 0.5208
+  }
+ },
+ "rel_mom_follow": {
+  "follow_rel_mom16_|z|>0.5": {
+   "wins": 131030,
+   "n": 268194,
+   "hit": 0.4886
+  }
+ },
+ "elapsed_sec": 107.7
+}
